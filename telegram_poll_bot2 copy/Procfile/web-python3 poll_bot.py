@@ -1,0 +1,1 @@
+web: python3 poll_bot.py
